@@ -1,3 +1,4 @@
+## Architecture of the project 
 This is out folder structure for now 
 
 routes/
@@ -14,14 +15,16 @@ services/
  ├─ video_service.py
 
  now i implement 1 step : 
+ =================================================================
  STEP 1 — Trend Discovery Engine
+ -----------------------------------------------------------------
  Goal
 
     top Google Trends keywords
     cleaned keywords list
     basic ranking score
     ready for next pipeline stage 
-
+-------------------------------------------------------------------
 ## Important: Google Trends API reality
 
 Google has no official free API.
@@ -32,3 +35,34 @@ So we use:
 👉 works without key
 👉 fully free
 👉 good enough for automation
+
+
+=================================================================
+STEP-2: AI Idea Generator Engine
+ -----------------------------------------------------------------
+ Goal
+
+    This engine will:
+    Expand keyword → multiple video ideas
+    Score ideas automatically
+    Pick best idea
+    Return structured JSON for next pipeline step
+-------------------------------------------------------------------
+
+Trend keyword
+     ↓
+IdeaGeneratorService
+     ↓
+LLM call (free model)
+     ↓
+Parse JSON
+     ↓
+Return best idea
+
+------------------------------------------------------------------
+We’ll implement using:
+
+👉 HuggingFace free inference API
+👉 or local open model later
+👉 clean structured prompts
+👉 strict JSON output

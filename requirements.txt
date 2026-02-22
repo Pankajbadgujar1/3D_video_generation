@@ -2,3 +2,5 @@ pytrends
 fastapi
 uvicorn 
 pandas
+httpx 
+python-dotenv

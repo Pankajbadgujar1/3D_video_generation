@@ -1,0 +1,4 @@
+pytrends
+fastapi
+uvicorn 
+pandas

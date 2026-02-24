@@ -7,3 +7,5 @@ moviepy
 numpy
 imageio
 imageio-ffmpeg
+gtts
+pydub

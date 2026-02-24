@@ -144,3 +144,5 @@ Image (Step-4)
 Video (Step-5)
    ↓
 Final Stitch (Step-6)
+
+ffplay final_output/final_video.mp4

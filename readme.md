@@ -38,7 +38,7 @@ So we use:
 
 
 =================================================================
-STEP-2: AI Idea Generator Engine
+## STEP-2: AI Idea Generator Engine
  -----------------------------------------------------------------
  Goal
 
@@ -68,7 +68,7 @@ We’ll implement using:
 👉 strict JSON output
 
 =================================================================
-STEP-3 — Script Generator Engine
+## STEP-3 — Script Generator Engine
  -----------------------------------------------------------------
  Goal
 
@@ -112,52 +112,35 @@ This is the core of my automation system.
 }
 
 ## Output
+==================================================================================
 
-{
-  "hook": "From healthcare to manufacturing, AI-powered robots are revolutionizing industries and changing our lives. Let's take a look at the top 5 robots that are making a difference.",
-  "narration": "Hello and welcome to our channel. I'm your host, [name], and today we're counting down the top 5 AI-powered robots that are transforming our world.",
-  "scenes": [
-    {
-      "scene": 1,
-      "visual": "Robotics lab with scientists working on AI-powered robots",
-      "duration": 5,
-      "image_prompt": "A futuristic robotics lab with scientists in white coats working on advanced robots",
-      "video_prompt": "Zoom in on a scientist holding a tablet with AI-powered robot software"
-    },
-    {
-      "scene": 2,
-      "visual": "Boston Dynamics' Spot robot",
-      "duration": 7,
-      "image_prompt": "A close-up shot of Boston Dynamics' Spot robot with its four legs and sensor suite",
-      "video_prompt": "Spot robot navigating through a rugged terrain with ease"
-    },
-    {
-      "scene": 3,
-      "visual": "T-HR3 robotic arm",
-      "duration": 5,
-      "image_prompt": "A high-angle shot of the T-HR3 robotic arm with its flexible joints and gripper",
-      "video_prompt": "T-HR3 robotic arm performing a delicate surgery"
-    },
-    {
-      "scene": 4,
-      "visual": "Sophia the humanoid robot",
-      "duration": 8,
-      "image_prompt": "A close-up shot of Sophia's face with her expressive eyes and lips",
-      "video_prompt": "Sophia the humanoid robot interacting with a human"
-    },
-    {
-      "scene": 5,
-      "visual": "Nursebot healthcare robot",
-      "duration": 10,
-      "image_prompt": "A shot of the Nursebot healthcare robot with its medical equipment and sensors",
-      "video_prompt": "Nursebot robot assisting a patient with medication and care"
-    }
-  ],
-  "subtitles": [
-    "1. Boston Dynamics' Spot robot: Designed for search and rescue operations",
-    "2. T-HR3 robotic arm: Revolutionizing healthcare and surgery",
-    "3. Sophia the humanoid robot: Pioneering AI-powered interaction",
-    "4. Nursebot healthcare robot: Transforming patient care",
-    "5. Atlas the humanoid robot: Leading the charge in disaster response"
-  ]
-}
+
+=================================================================================
+Step 3: Script generation
+
+
+=================================================================================
+Step 4: Image generation
+
+
+=================================================================================
+STEP-5 — Video Generator using AnimateDiff (via Replicate API)
+
+Why Replicate?
+
+✔ Free credits when you sign up
+✔ No local GPU needed
+✔ Stable API
+✔ AnimateDiff already hosted
+✔ Easy FastAPI integration
+
+
+
+## Architecture After This Step
+Script (Step-3)
+   ↓
+Image (Step-4)
+   ↓
+Video (Step-5)
+   ↓
+Final Stitch (Step-6)

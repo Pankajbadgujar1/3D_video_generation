@@ -1,7 +1,9 @@
-pytrends
 fastapi
-uvicorn 
-pandas
-httpx 
+uvicorn
+httpx
 python-dotenv
 pillow
+moviepy
+numpy
+imageio
+imageio-ffmpeg
